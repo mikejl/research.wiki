@@ -8,5 +8,5 @@
 
 
 ## Reference Links:
-[MongoDB](http://www.mongodb.org/)
-[PyMongo](http://api.mongodb.org/python/current/)
+* [MongoDB](http://www.mongodb.org/)
+* [PyMongo](http://api.mongodb.org/python/current/)
