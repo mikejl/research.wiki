@@ -12,3 +12,62 @@
 * [PyMongo](http://api.mongodb.org/python/current/)
 * [Python CS doc](http://interactivepython.org/runestone/static/pythonds/index.html)
 * [pypy.org performance](http://pypy.org/performance.html)
+
+# System Setup Notes
+
+### Install systat for SAR
+yum install systat
+
+### MongoDB Install
+Setup the 
+http://docs.mongodb.org/manual/tutorial/install-mongodb-on-red-hat-centos-or-fedora-linux/
+Create a 
+`/etc/yum.repos.d/mongodb.repo` 
+
+file with:
+
+`[mongodb]`
+`name=MongoDB Repository`
+`baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64/`
+`gpgcheck=0`
+`enabled=1`
+
+`yum install mongodb-org`
+
+Service: mongod
+chkconfig (on 5 by default)
+/etc/mongod.conf
+
+### Edit Config
+DB at: dbpath=/var/lib/mongo
+
+
+### RoboMongo
+http://robomongo.org/
+Install rpm package from: http://robomongo.org/files/linux/robomongo-0.8.4-x86_64.rpm
+as root: 
+`yum install robomongo-0.8.4-x86_64.rpm`
+
+### Install pip
+To install or upgrade pip, securely download get-pip.py
+# python get-pip.py 
+
+### Install pymongo
+`easy_install pymongo`
+
+### Sudo no password
+visudo 
+use the “%wheel ALL NOPASSWD: ALL” option in the config.
+
+## Research 1 system add:
+
+## iPython Notebook 
+pip install ipython[notebook]
+
+## Install R and Rstudio 
+http://www.rstudio.com/products/rstudio/download/
+
+
+# Fedora 20
+
+* Try the CentOS7 steps.  May need to edit for mongoDB startup.
