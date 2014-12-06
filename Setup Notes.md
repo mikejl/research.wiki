@@ -67,7 +67,7 @@ use the “%wheel ALL NOPASSWD: ALL” option in the config.
 ## Research 1 system add:
 
 ## iPython Notebook   
-`pip install ipython[notebook]`
+`pip install ipython[all]`
 
 ## Install R and Rstudio   
 http://www.rstudio.com/products/rstudio/download/
