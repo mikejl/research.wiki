@@ -42,7 +42,8 @@ chkconfig (on 5 by default)
 DB at: dbpath=/var/lib/mongo
 
 ### Install GCC  
-`yum install gcc`
+`yum install gcc`  
+`yum install gcc-c++`  
 
 ### Install Git  
 `yum install git`
