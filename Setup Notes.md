@@ -44,6 +44,9 @@ DB at: dbpath=/var/lib/mongo
 ### Install GCC  
 `yum install gcc`
 
+### Install Git  
+`yum install git`
+
 ### RoboMongo
 http://robomongo.org/
 Install rpm package from: http://robomongo.org/files/linux/robomongo-0.8.4-x86_64.rpm
