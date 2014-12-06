@@ -1,3 +1,29 @@
+**Lab Hardware:**
+
+System Type: 	HP Compaq Workstation
+
+CPU:			Intel Core 2 E8400 3Ghz
+
+Memory:		3,713,328Kb (3.7 GB)
+
+Disk:			320 GB 
+2.5 inch USB 2.0 SATA Drive Enclosure 
+
+Format:
+XFS file systems on CentOS  
+ext4 on Fedora
+/home 	250GB
+/boot 		500MB
+/ 		51GB
+swap 		3.25GB
+
+OS:  
+CentOS 7.0 64 Bit  
+Fedora 20 64 Bit
+
+
+***
+
 `System	        Station#     Type	OS	IP (192.168.1.xxx)	Disk#`
   
 `research1      S25	     Main     CentOS-7.0_64	100	      ATQ090621307`   
