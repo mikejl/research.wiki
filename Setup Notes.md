@@ -41,6 +41,8 @@ chkconfig (on 5 by default)
 ### Edit Config
 DB at: dbpath=/var/lib/mongo
 
+### Install GCC  
+`yum install gcc`
 
 ### RoboMongo
 http://robomongo.org/
