@@ -29,8 +29,9 @@ file with:
 `name=MongoDB Repository`  
 `baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64/`  
 `gpgcheck=0`  
-`enabled=1` 
-Run:  
+`enabled=1`   
+
+Run:    
 `yum install mongodb-org`  
 
 Service: mongod
