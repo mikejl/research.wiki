@@ -81,4 +81,10 @@ http://www.rstudio.com/products/rstudio/download/
 # Github Clone Command Line  
 `git clone https://mikejl:k59tjxNnjZ%3Sd@github.com/mikejl/research.git`
 
-_May need to look at hosting a copy local (off research1 system) then having the test systems pull from it._
+# Service Setup:
+View service settings:  
+`systemctl list-unit-files`  
+Set to run (httpd example)  
+`sudo systemctl enable httpd.service`  
+
+
