@@ -70,9 +70,6 @@ use the “%wheel ALL NOPASSWD: ALL” option in the config.
 ## iPython Notebook   
 `pip install ipython[all]`
 
-## Install R and Rstudio   
-http://www.rstudio.com/products/rstudio/download/
-
 # Github Clone Command Line  
 Setup repo  
 `git clone https://mikejl:k59tjxNnjZ%3Sd@github.com/mikejl/research.git`  
