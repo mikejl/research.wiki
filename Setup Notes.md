@@ -73,13 +73,11 @@ use the “%wheel ALL NOPASSWD: ALL” option in the config.
 ## Install R and Rstudio   
 http://www.rstudio.com/products/rstudio/download/
 
-
-# Fedora 20
-* Try the CentOS7 steps.  May need to edit for mongoDB startup.
-
-
 # Github Clone Command Line  
-`git clone https://mikejl:k59tjxNnjZ%3Sd@github.com/mikejl/research.git`
+Setup repo  
+`git clone https://mikejl:k59tjxNnjZ%3Sd@github.com/mikejl/research.git`  
+Sync repo (from ~/research)    
+`git pull`  
 
 # Service Setup:
 View service settings:  
