@@ -87,4 +87,8 @@ View service settings:
 Set to run (httpd example)  
 `sudo systemctl enable httpd.service`  
 
-
+Install:  
+* httpd
+* vsftp
+* samba  
+sshd already installed and running.
