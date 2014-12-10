@@ -92,3 +92,9 @@ Install:
 * vsftp
 * samba  
 sshd already installed and running.
+
+Media server use Plex (copy rpm to each system)
+
+Use rpm to install.    
+`sudo yum install plexmediaserver_xxxxxxx.rpm`  
+
