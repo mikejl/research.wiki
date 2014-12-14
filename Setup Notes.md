@@ -65,6 +65,11 @@ To install or upgrade pip, securely download get-pip.py
 `visudo`  
 use the “%wheel ALL NOPASSWD: ALL” option in the config.
 
+
+## Load tabulate on systems  
+`pip install tabulate`
+https://pypi.python.org/pypi/tabulate  
+
 ## Research 1 system add:
 
 ## iPython Notebook   
@@ -92,4 +97,3 @@ Media server use Plex (copy rpm to each system)
 
 Use rpm to install.    
 `sudo yum install plexmediaserver_xxxxxxx.rpm`  
-
