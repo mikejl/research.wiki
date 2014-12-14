@@ -90,4 +90,3 @@ _For each area (Service, Policy and Context) generate a unique hash (fingerprint
 `{Fp} <-- final hash`  
 
 
-![FP Img](https://dl-web.dropbox.com/get/Research/SII-Fp.png?_subject_uid=5379007&w=AAD9_CasYm26pCWr9QbH9hogK-vwcu-KVL7sffrWp5qb-w)
