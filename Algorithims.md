@@ -83,10 +83,10 @@ _For each area (Service, Policy and Context) generate a unique hash (fingerprint
 `Set H1 = "";`  
 `Set H2 = item from array;`  
 `H1 || H2 <-- Hash as new H1;`  
-`For item +1;`  
-`H1 = item;`  
-`H2 = Previous H1;`  
-`H1 || H2 < -- Hash until end of array`  
+`  For item +1 to N;`  
+`  H1 = item;`  
+`  H2 = Previous H1;`  
+`  H1 || H2 < -- Hash`  
 `{Fp} <-- final hash`  
 
 
