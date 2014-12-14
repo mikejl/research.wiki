@@ -71,3 +71,23 @@ _From raw Boolean data build tuple, extracting domain and creating hash on key i
 `e. Get Boolean domain {D};`  
 `f. Hash <— {p, Dt, t, D};`  
 `2. Tuple of {N, T, p, Dt, t, D, Hash, Date/Time}`  
+
+## Algorithm 5. Build Fingerprint Hash
+_For each area (Service, Policy and Context) generate a unique hash (fingerprint) based on a chain hash of each tuple value of that area._  
+`Inputs:`  
+`- System Name (N)`  
+`- Test Number (T)`
+`- Array of hashes for the area (S, P, C)`  
+`Outputs:`  
+`For each item in hash array:`  
+`Set H1 = "";`  
+`Set H2 = item from array;`  
+`H1 || H2 <-- Hash as new H1;`  
+`For item +1;`  
+`H1 = item;`  
+`H2 = Previous H1;`  
+`H1 || H2 < -- Hash until end of array`  
+`{Fp} <-- final hash`  
+
+
+![FP Img](https://www.dropbox.com/s/ef4yoho6g47513v/SII-Fp.png)
