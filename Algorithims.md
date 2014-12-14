@@ -6,6 +6,11 @@ The algorithms are used in data collection of the following areas:
 
 ***
 
+Hash values are computed by:
+1. Each configuration tuple for Service (S), Boolean/Policy (P), and File Context (C)
+2. A fingerprint hash is computed for each areas (S, B, C)
+3. A hash by domain is computed (chain hash of each # for S, B and C)
+
  
 ## Algorithm 1. Build System Table
 _System table hold summary data of test results and data._  
