@@ -79,14 +79,14 @@ _For each area (Service, Policy and Context) generate a unique hash (fingerprint
 `- Test Number (T)`
 `- Array of hashes for the area (S, P, C)`  
 `Outputs:`  
-`For each item in hash array:`  
-`Set H1 = "";`  
-`Set H2 = item from array;`  
+`For first item in hash array:`  
+`--Set H1 = "";`  
+`--Set H2 = item from array;`  
 `H1 || H2 <-- Hash as new H1;`  
-`  For item +1 to N;`  
-`  H1 = item;`  
-`  H2 = Previous H1;`  
-`  H1 || H2 < -- Hash`  
+`--For item +1 to N;`  
+`--H1 = item;`  
+`--H2 = Previous H1;`  
+`--H1 || H2 < -- Hash`  
 `{Fp} <-- final hash`  
 
 
