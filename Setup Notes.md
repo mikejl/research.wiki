@@ -16,7 +16,10 @@
 # System Setup Notes
 
 ### Install systat for SAR
-yum install systat
+`yum install systat`  
+
+### Install setools  
+`sudo yum install setools`  
 
 ### MongoDB Install
 Setup the 
