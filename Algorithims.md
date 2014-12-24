@@ -89,4 +89,20 @@ _For each area (Service, Policy and Context) generate a unique hash (fingerprint
 `--H1 || H2 < -- Hash`  
 `{Fp} <-- final hash`  
 
-
+## Algorithm 6. Differential  
+1. Compair test fingerprint (Tfp) with baseline fingerprint (Bpf) for (x = pfp, sfp, cfp)  
+    `Bfp(x) == Tfp(x)`  
+    `If no diff return (no diff) else:`  
+2. Compair hash stacks  
+    `Pull B(x)fp  (pull _id, Hash)  Bashline hash = Bh`  
+    `Pull T(x)fp  (pull _id, Hash)  Test Hash = Th`  
+    `If Bh != Th then`  
+         `diff = 1`  
+    `Else`  
+         `diff = 0`    
+3. Pull Diff data
+    `For each Diff == 1`  
+    `Pull data tuple by _id`  
+4. List differences
+    `By Service, Policy, FContext`  
+    `By Domain`  
