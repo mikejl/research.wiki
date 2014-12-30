@@ -64,12 +64,12 @@ _From raw Boolean data build tuple, extracting domain and creating hash on key i
 `- Test Number (T)`  
 `Outputs:`  
 `1. For each context in context data:`  
-`    a. Get Boolean name {p};`  
-`    b. Get Boolean Description {D};`  
-`    c. Get Boolean state {t};`  
-`    d. Get Boolean default state {Dt};`  
-`    e. Get Boolean domain {D};`  
-`    f. Hash <— {p, Dt, t, D};`  
+    `a. Get Boolean name {p};`  
+    `b. Get Boolean Description {D};`  
+    `c. Get Boolean state {t};`  
+    `d. Get Boolean default state {Dt};`  
+    `e. Get Boolean domain {D};`  
+    `f. Hash <— {p, Dt, t, D};`  
 `2. Tuple of {N, T, p, Dt, t, D, Hash, Date/Time}`  
 
 ## Algorithm 5. Build Fingerprint Hash
