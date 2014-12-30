@@ -90,10 +90,10 @@ Outputs:
 3. {Fp} <-- final hash   
 
 ## Algorithm 6. Differential  
-1. Compair test fingerprint (Tfp) with baseline fingerprint (Bpf) for (x = pfp, sfp, cfp)  
+1. Compare test fingerprint (Tfp) with baseline fingerprint (Bpf) for (x = pfp, sfp, cfp)  
     `Bfp(x) == Tfp(x)`  
     `If no diff return (no diff) else:`  
-2. Compair hash stacks  
+2. Compare hash stacks  
     `Pull B(x)fp  (pull _id, Hash)  Bashline hash = Bh`  
     `Pull T(x)fp  (pull _id, Hash)  Test Hash = Th`  
     `If Bh != Th then`  
