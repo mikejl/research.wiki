@@ -74,20 +74,20 @@ _From raw Boolean data build tuple, extracting domain and creating hash on key i
 
 ## Algorithm 5. Build Fingerprint Hash
 _For each area (Service, Policy and Context) generate a unique hash (fingerprint) based on a chain hash of each tuple value of that area._  
-`Inputs:`  
-`- System Name (N)`  
-`- Test Number (T)`
-`- Array, sorted by name, of hashes for the area (S, P, C)`  
-`Outputs:`  
-`1. For first item in hash array:`  
-`--a. Set H1 = "";`  
-`--b. Set H2 = item from array;`  
-`2. H1 || H2 <-- Hash as new H1;`  
-`--a. For item +1 to N;`  
-`--b. H1 = item;`  
-`--c. H2 = Previous H1;`  
-`--d. H1 || H2 < -- Hash`  
-`3. {Fp} <-- final hash`  
+Inputs:  
+    `- System Name (N)`  
+    `- Test Number (T)`
+    `- Array, sorted by name, of hashes for the area (S, P, C)`  
+Outputs:  
+1. For first item in hash array:  
+    `a. Set H1 = "";`  
+    `b. Set H2 = item from array;`  
+2. H1 || H2 <-- Hash as new H1  
+    `a. For item +1 to N;`  
+    `b. H1 = item;`  
+    `c. H2 = Previous H1;`  
+    `d. H1 || H2 < -- Hash`  
+3. {Fp} <-- final hash   
 
 ## Algorithm 6. Differential  
 1. Compair test fingerprint (Tfp) with baseline fingerprint (Bpf) for (x = pfp, sfp, cfp)  
