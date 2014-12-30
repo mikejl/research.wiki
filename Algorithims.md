@@ -103,6 +103,6 @@ Outputs:
 3. Pull Diff data
     `For each Diff == 1`  
     `Pull data tuple by _id`  
-4. List differences
+4. List differences  
     `By Service, Policy, FContext`  
-    `By Domain`  
+
