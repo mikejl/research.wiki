@@ -12,7 +12,7 @@ Hash values are computed by:
 3. A hash by domain is computed (chain hash of each # for S, B and C)  
 
  
-## Algorithm 1. Build System Table
+## Algorithm 1. Build Results Table
 _System table hold summary data of test results and data._  
 `Inputs:`  
 `- System Name (N)`  
@@ -35,10 +35,10 @@ _For each service build a tuple from raw data collected._
 `- Test Number (T)`  
 `Outputs:`  
 `1. For each system in system data:`  
-`a. Get service name {S};`  
-`b. Get service security context {C};`  
-`c. Get service domain {D};`  
-`d. Hash <— {S, D, C};`  
+`--a. Get service name {S};`  
+`--b. Get service security context {C};`  
+`--c. Get service domain {D};`  
+`--d. Hash <— {S, D, C};`  
 `2. Tuple of {N, T, S, C, D , Hash, Date/Time}`  
 
 ## Algorithm 3. Build File Context Tuple
@@ -48,28 +48,28 @@ _From the raw file context data build a file (object) context tuple extracting k
 `- Test Number (T)`  
 `Outputs:`  
 `1. For each context in context data:`  
-`a. Get Path {P};`  
-`b. Get object type {Ot};`  
-`c. Get object security context {C};`  
-`d. Get object domain {D};`  
-`e. Get object (O) name {On};`  
-`f. Hash <— {P, Ot, C};`  
+`--a. Get Path {P};`  
+`--b. Get object type {Ot};`  
+`--c. Get object security context {C};`  
+`--d. Get object domain {D};`  
+`--e. Get object (O) name {On};`  
+`--f. Hash <— {P, Ot, C};`  
 `2. Tuple of {N, T, P, Ot, C, D, Hash, Date/Time}`  
 
 
-## Algorithm 4. Build System Policy Table
+## Algorithm 4. Build Policy (Boolean) Table
 _From raw Boolean data build tuple, extracting domain and creating hash on key items._   
 `Inputs:`  
 `- System Name (N)`  
 `- Test Number (T)`  
 `Outputs:`  
 `1. For each context in context data:`  
-    `a. Get Boolean name {p};`  
-    `b. Get Boolean Description {D};`  
-    `c. Get Boolean state {t};`  
-    `d. Get Boolean default state {Dt};`  
-    `e. Get Boolean domain {D};`  
-    `f. Hash <— {p, Dt, t, D};`  
+`--a. Get Boolean name {p};`  
+`--b. Get Boolean Description {D};`  
+`--c. Get Boolean state {t};`  
+`--d. Get Boolean default state {Dt};`  
+`--e. Get Boolean domain {D};`  
+`--f. Hash <— {p, Dt, t, D};`  
 `2. Tuple of {N, T, p, Dt, t, D, Hash, Date/Time}`  
 
 ## Algorithm 5. Build Fingerprint Hash
@@ -77,17 +77,17 @@ _For each area (Service, Policy and Context) generate a unique hash (fingerprint
 `Inputs:`  
 `- System Name (N)`  
 `- Test Number (T)`
-`- Array of hashes for the area (S, P, C)`  
+`- Array, sorted by name, of hashes for the area (S, P, C)`  
 `Outputs:`  
-`For first item in hash array:`  
-`--Set H1 = "";`  
-`--Set H2 = item from array;`  
-`H1 || H2 <-- Hash as new H1;`  
-`--For item +1 to N;`  
-`--H1 = item;`  
-`--H2 = Previous H1;`  
-`--H1 || H2 < -- Hash`  
-`{Fp} <-- final hash`  
+`1. For first item in hash array:`  
+`--a. Set H1 = "";`  
+`--b. Set H2 = item from array;`  
+`2. H1 || H2 <-- Hash as new H1;`  
+`--a. For item +1 to N;`  
+`--b. H1 = item;`  
+`--c. H2 = Previous H1;`  
+`--d. H1 || H2 < -- Hash`  
+`3. {Fp} <-- final hash`  
 
 ## Algorithm 6. Differential  
 1. Compair test fingerprint (Tfp) with baseline fingerprint (Bpf) for (x = pfp, sfp, cfp)  
