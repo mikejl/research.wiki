@@ -80,7 +80,7 @@ https://pypi.python.org/pypi/tabulate
 
 # Github Clone Command Line  
 Setup repo  
-`git clone https://mikejl:k59tjxNnjZ%3Sd@github.com/mikejl/research.git`  
+`git clone https://mikejl:xxxxxxx@github.com/mikejl/research.git`  
 Sync repo (from ~/research)    
 `git pull`  
 
