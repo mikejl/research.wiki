@@ -24,4 +24,5 @@ Research using a quantitative framework that detects changes of SELinux's config
 * RQ3. Does collecting the relationship of service to policy to object by domain detect changes to object context and indicate related services and policies?
 * RQ4. Does collecting the relationship of service to policy to object by domain detect services not covered under any security policies?
 
-
+# Research Process
+Research was preformed in [Design Science Research in Information Systems](http://desrist.org/desrist/content/design-science-research-in-information-systems.pdf)
