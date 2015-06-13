@@ -10,7 +10,7 @@
 _There is a lack of methods to ensure SELinux configuration compliance._
 
 
-# Hypothesis
+# Proposition 
 _New SELinux Integrity Instrumentation (SII) can prove compliance to security policies through detection of change._
 
 Research using a quantitative framework that detects changes of SELinux's configuration will mitigate configuration uncertainties.  In addition the mapping of services, objects and policies will allow for monitoring, auditing and reporting of the SELinux configuration.  
