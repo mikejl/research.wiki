@@ -25,4 +25,10 @@ Research using a quantitative framework that detects changes of SELinux's config
 * RQ4. Does collecting the relationship of service to policy to object by domain detect services not covered under any security policies?
 
 # Research Process
-Research was preformed in [Design Science Research in Information Systems](http://desrist.org/desrist/content/design-science-research-in-information-systems.pdf)
+Research was performed in [Design Science Research in Information Systems](http://desrist.org/desrist/content/design-science-research-in-information-systems.pdf)
+
+# Dissertation
+SELinux Integrity Instrumentation (SII): Instrumenting SELinux for configuration auditing and integrity monitoring
+Libassi, Mike.   Colorado Technical University ProQuest Dissertations & Theses,  2016. 3717282.
+[ProQuest](https://www.proquest.com/docview/1711739260/?sourcetype=Dissertations%20&%20Theses)
+
